@@ -1,11 +1,8 @@
-Testing on Windows
-==================
-
-* install Python 3
+* install `Python 3 <https://www.python.org/downloads/>`_
 
   * let the installer set up the ``PATH`` environment variable
 
-* install `MSYS2`_
+* install `MSYS2 <http://msys2.github.io>`_
 
   * set the user environment variable ``MSYS2_PATH_TYPE`` to ``inherit``
   * always run the "MSYS2 MinGW 64-bit" shell
@@ -31,12 +28,10 @@ Testing on Windows
 
   * or get the binaries from http://blog.alivate.com.au/poppler-windows/ and add the bin path to your PATH
 
-* install `ImageMagick`_ 
+* install `ImageMagick <http://www.imagemagick.org/script/binary-releases.php#windows>`_ 
 
   * (The ImageMagick available from MSYS2 repositories is `broken`_)
   * keep "Add application directory to your system path" ticked
   * tick "Install legacy utilities (e.g. convert)"
 
-.. _MSYS2: http://msys2.github.io
-.. _ImageMagick: http://www.imagemagick.org/script/binary-releases.php#windows
-.. _broken: https://github.com/Alexpux/MINGW-packages/issues/1609
+  .. _broken: https://github.com/Alexpux/MINGW-packages/issues/1609
