@@ -7,28 +7,28 @@
   * set the user environment variable ``MSYS2_PATH_TYPE`` to ``inherit``
   * always run the "MSYS2 MinGW 64-bit" shell
   * edit ``/etc/nsswitch.conf`` and insert ``windows`` between ``db_home:`` and ``cygwin`` (`source <https://github.com/Alexpux/MSYS2-packages/issues/115>`_)
-  * upgrade packages
+  * upgrade packages::
 
         pacman -Syu
 
-  * install additional packages
+  * install additional packages::
 
         pacman -S git mingw-w64-x86_64-tk tar unzip make
 
-  * add the following to your .bashrc to fix ``gitk`` and ``git-gui`` (`source`_)
+  * add the following to your .bashrc to fix ``gitk`` and ``git-gui`` (`source`_)::
 
         export GIT_GUI_LIB_DIR=/c/msys64/usr/share/git-gui/lib
 
     .. _source: http://stackoverflow.com/questions/34985437/how-to-use-gitk-with-msys2#comment61166595_34987903
 
-  * configure git to not perform CRLF convesion
+  * configure git to not perform CRLF convesion::
 
         git config --global core.autocrlf input
         git config --global core.eol lf
 
 * install poppler utils
 
-  * either install through pacman
+  * either install through pacman::
 
        pacman -S mingw-w64-x86_64-poppler
 
