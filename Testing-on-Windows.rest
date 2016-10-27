@@ -7,13 +7,19 @@
   * set the user environment variable ``MSYS2_PATH_TYPE`` to ``inherit``
   * always run the "MSYS2 MinGW 64-bit" shell
   * edit ``/etc/nsswitch.conf`` and insert ``windows`` between ``db_home:`` and ``cygwin`` (`source <https://github.com/Alexpux/MSYS2-packages/issues/115>`_)
+  * add the Git for Windows repository by adding the following to ``/etc/pacman.conf`` (`source <http://stackoverflow.com/questions/40262434/what-are-the-differences-between-msys-git-and-git-for-windows-mingw-w64-x86-64-g>`_)::
+
+        [git-for-windows]
+        Server = https://dl.bintray.com/$repo/pacman/$arch
+        SigLevel = Optional
+
   * upgrade packages::
 
         pacman -Syu
 
   * install additional packages::
 
-        pacman -S git mingw-w64-x86_64-tk tar unzip make
+        pacman -S tar unzip make mingw-w64-x86_64-git mingw-w64-x86_64-tk 
 
   * add the following to your .bashrc to fix ``gitk`` and ``git-gui`` (`source`_)::
 
