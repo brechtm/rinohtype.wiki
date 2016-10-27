@@ -21,12 +21,6 @@
 
         pacman -S tar unzip make mingw-w64-x86_64-git mingw-w64-x86_64-tk 
 
-  * add the following to your .bashrc to fix ``gitk`` and ``git-gui`` (`source`_)::
-
-        export GIT_GUI_LIB_DIR=/c/msys64/usr/share/git-gui/lib
-
-    .. _source: http://stackoverflow.com/questions/34985437/how-to-use-gitk-with-msys2#comment61166595_34987903
-
   * configure git to not perform CRLF convesion::
 
         git config --global core.autocrlf input
